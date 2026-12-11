@@ -6,7 +6,7 @@ require_relative "../custom_download_strategy"
 class Launchpad < Formula
   desc "Software to be used as a service scaffolding tool for Clicks & Mortar engineers"
   homepage "https://clicksandmortar.tech/"
-  version "2.380.0"
+  version "2.381.0"
   license "MIT"
 
   depends_on "gitleaks" => "8.18.2"
@@ -14,8 +14,8 @@ class Launchpad < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/clicksandmortar/launchpad/releases/download/v2.380.0/Launchpad_2.380.0_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "cdd72dbc3bbe50536244474300055630cd558d2946f7a28f8345df9be333b8b7"
+      url "https://github.com/clicksandmortar/launchpad/releases/download/v2.381.0/Launchpad_2.381.0_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "f3fadb7768bd135d6c60f4b4ba60f694d7597029c48c43f8494f13b780d247bb"
 
       def install
         bin.install "launchpad"
@@ -26,8 +26,8 @@ class Launchpad < Formula
   on_linux do
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/clicksandmortar/launchpad/releases/download/v2.380.0/Launchpad_2.380.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-        sha256 "5e10dc8796e9448c5127cc99e46d5f0fa5891ec697cb84dfcdfcacc162427859"
+        url "https://github.com/clicksandmortar/launchpad/releases/download/v2.381.0/Launchpad_2.381.0_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+        sha256 "68f2885bff6d621e4b78b96a7a21951f220bd15b4be993fa5b1a55b99cff27de"
 
         def install
           bin.install "launchpad"
